@@ -1,0 +1,28 @@
+# Environment files
+.env
+
+# Node modules
+node_modules/
+
+# Build outputs
+dist/
+build/
+certs/
+
+# DB Files
+database/users.db
+
+# Logs
+*.log
+
+# TypeScript cache
+*.tsbuildinfo
+
+# MacOS system files
+.DS_Store
+
+# VSCode settings
+.vscode/
+
+# Ignore your specific retriever folder
+/src/retrievers/HSBC\ Egypt/
